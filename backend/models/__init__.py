@@ -1,0 +1,43 @@
+"""SQLAlchemy ORM models for Local AI Marketing Agency."""
+
+from backend.models.tables import (
+    Agent,
+    AgentTask,
+    AnalyticsRecord,
+    ApiProvider,
+    ApplicationLog,
+    AutomationSchedule,
+    Base,
+    BrandSetting,
+    BudgetSetting,
+    Business,
+    Campaign,
+    GeneratedContent,
+    MediaAsset,
+    PublicationRecord,
+    ScheduledPost,
+    SocialAccount,
+    UsageRecord,
+    VideoProject,
+)
+
+__all__ = [
+    "Base",
+    "Business",
+    "BrandSetting",
+    "Campaign",
+    "Agent",
+    "AgentTask",
+    "GeneratedContent",
+    "MediaAsset",
+    "VideoProject",
+    "SocialAccount",
+    "ScheduledPost",
+    "PublicationRecord",
+    "ApiProvider",
+    "UsageRecord",
+    "BudgetSetting",
+    "AutomationSchedule",
+    "AnalyticsRecord",
+    "ApplicationLog",
+]
